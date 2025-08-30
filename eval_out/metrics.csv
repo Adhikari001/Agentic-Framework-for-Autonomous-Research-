@@ -1,0 +1,1 @@
+topic,planner_latency_s,researcher_latency_s,summarizer_latency_s,writer_latency_s,e2e_latency_s,num_subquestions,num_links,failed_links,summary_len_chars,summary_len_tokens,summary_num_sentences,distinct1,distinct2,redundancy_3gram,rouge1_f,rouge2_f,rougeL_f,bertscore_f1_mean,html_path

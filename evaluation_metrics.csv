@@ -1,0 +1,4 @@
+topic,num_subquestions,planner_time,num_links,researcher_time,num_failed_links,summary_word_count,summariser_time,total_time
+Impact of artificial intelligence on healthcare,4,1.8932418000185862,20,2.4092505999142304,1,241,61.23497790005058,65.5374702999834
+Renewable energy sources and their future,4,5.68882979999762,20,3.1163200000301003,1,283,89.46073709998745,98.26588690001518
+History of quantum computing,4,4.172992000007071,20,2.714662899961695,1,233,84.86974560003728,91.75740050000604

@@ -1,0 +1,6 @@
+langchain
+langchain-ollama
+requests
+beautifulsoup4
+markdown2
+python-dotenv
